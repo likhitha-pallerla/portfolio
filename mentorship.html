@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="1:1 Mentorship with Likhitha Pallerla — Software Engineer 2 @ Microsoft. Career strategy, system design, mock interviews, and microservices mastery." />
+  <title>Mentorship · Likhitha Pallerla</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="mentorship.css?v=5" />
+</head>
+<body>
+  <canvas id="bgCanvas"></canvas>
+  <div class="grid-overlay"></div>
+  <div class="gradient-orb orb-1"></div>
+  <div class="gradient-orb orb-2"></div>
+  <div class="gradient-orb orb-3"></div>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>LP<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="mentorship.html" class="nav-highlight active">Mentorship</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a href="#plans" class="nav-cta">Book a Session</a>
+      <button class="nav-burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mentorship Hero -->
+  <section class="m-hero">
+    <div class="m-hero-content">
+      <div class="hero-badge reveal">
+        <span class="status-dot"></span>
+        Now accepting mentees · Limited slots / month
+      </div>
+      <h1 class="m-hero-title reveal">
+        Level up with a <span class="gradient-text">Microsoft engineer</span>
+        <br />who's been <span class="outline-text">in the trenches.</span>
+      </h1>
+      <p class="m-hero-sub reveal">
+        I'm <strong>Likhitha Pallerla</strong> — Software Engineer 2 at Microsoft. I've architected
+        microservices at BNY Mellon, shipped near-real-time pipelines at Goldman Sachs, and now
+        own enterprise revenue platforms moving billions through Microsoft's CRM.
+        <span class="m-highlight">Let me help you skip the years it took me to figure this out.</span>
+      </p>
+      <div class="m-hero-trust reveal">
+        <div class="trust-item"><div class="trust-num">5+</div><div class="trust-lbl">Years FAANG/Fortune 100</div></div>
+        <div class="trust-item"><div class="trust-num">100+</div><div class="trust-lbl">Engineers influenced</div></div>
+        <div class="trust-item"><div class="trust-num">#1</div><div class="trust-lbl">Smart India Hackathon</div></div>
+        <div class="trust-item"><div class="trust-num">99%</div><div class="trust-lbl">Uptime owned in prod</div></div>
+      </div>
+      <a href="#plans" class="btn btn-primary btn-lg reveal">
+        <span>See Mentorship Plans</span>
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Who is this for -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who this is for</span>
+        <h2 class="section-title">Built for engineers ready to <span class="gradient-text">level up.</span></h2>
+      </div>
+      <div class="audience-grid">
+        <div class="audience-card reveal">
+          <div class="audience-icon">🎓</div>
+          <h3>Students & New Grads</h3>
+          <p>Cracking your first SDE role at a top company — interview prep, resume craft, & real-world readiness.</p>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-icon">🚀</div>
+          <h3>SDE-1 / SDE-2 Engineers</h3>
+          <p>Pushing for promotion, switching to FAANG/MAANG, or deepening system design & microservices fluency.</p>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-icon">🔄</div>
+          <h3>Career Switchers</h3>
+          <p>Coming from QA, support, or non-CS backgrounds — a clear, no-BS path to becoming a serious backend engineer.</p>
+        </div>
+        <div class="audience-card reveal">
+          <div class="audience-icon">🌍</div>
+          <h3>Women in Tech</h3>
+          <p>Navigating bias, asking for what you're worth, and building a long-term technical leadership career.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section id="plans" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Pick your <span class="gradient-text">growth path.</span></h2>
+        <p class="section-sub">Transparent, fair pricing in INR (₹) with USD ($) equivalents. Pay instantly via UPI — scan, pay, done.</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- Plan 1: Career Strategy -->
+        <div class="plan-card reveal">
+          <div class="plan-header">
+            <div class="plan-emoji">🎯</div>
+            <h3>Career Strategy Call</h3>
+            <p class="plan-tagline">A focused 1:1 to unblock your next move.</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-amount">₹1,499</span>
+            <span class="price-usd">~ $18</span>
+          </div>
+          <div class="plan-meta">45 min · 1 session · Recording included</div>
+          <ul class="plan-features">
+            <li>Career roadmap tailored to your goals</li>
+            <li>Honest feedback on where you stand</li>
+            <li>FAANG/MAANG transition strategy</li>
+            <li>Compensation negotiation playbook</li>
+            <li>Action items doc shared post-call</li>
+          </ul>
+          <button class="plan-cta" data-plan="Career Strategy Call" data-amount="1499" data-currency="INR">
+            Book Now <span>→</span>
+          </button>
+        </div>
+
+        <!-- Plan 2: Mock Interview -->
+        <div class="plan-card reveal">
+          <div class="plan-header">
+            <div class="plan-emoji">🎤</div>
+            <h3>Mock Interview</h3>
+            <p class="plan-tagline">Real interview, real feedback. No theatrics.</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-amount">₹2,999</span>
+            <span class="price-usd">~ $36</span>
+          </div>
+          <div class="plan-meta">60 min · 1 session · Detailed scorecard</div>
+          <ul class="plan-features">
+            <li>Choice: System Design, DSA, or Behavioral</li>
+            <li>Real-world FAANG-style problems</li>
+            <li>Live coding & whiteboarding</li>
+            <li>Written feedback + improvement plan</li>
+            <li>Tips on what your interviewer is grading</li>
+          </ul>
+          <button class="plan-cta" data-plan="Mock Interview" data-amount="2999" data-currency="INR">
+            Book Now <span>→</span>
+          </button>
+        </div>
+
+        <!-- Plan 3: Premium Monthly (HIGHLIGHT) -->
+        <div class="plan-card highlight reveal">
+          <div class="plan-badge">MOST POPULAR</div>
+          <div class="plan-header">
+            <div class="plan-emoji">💎</div>
+            <h3>Premium 1:1 Mentorship</h3>
+            <p class="plan-tagline">Your unfair advantage. Compounding over 90 days.</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-amount">₹9,999</span>
+            <span class="price-period">/ month</span>
+            <span class="price-usd">~ $119 / month</span>
+          </div>
+          <div class="plan-meta">4 sessions / month · Slack access · Code reviews</div>
+          <ul class="plan-features">
+            <li>Weekly 45-min 1:1 calls</li>
+            <li>Async Slack/WhatsApp access (M–F)</li>
+            <li>Code & PR reviews (up to 5 / month)</li>
+            <li>Personalized learning roadmap</li>
+            <li>Resume + LinkedIn polish included</li>
+            <li>Mock interviews on demand</li>
+            <li>Priority booking & rescheduling</li>
+          </ul>
+          <button class="plan-cta primary" data-plan="Premium 1:1 Mentorship" data-amount="9999" data-currency="INR">
+            Start Premium <span>→</span>
+          </button>
+        </div>
+
+        <!-- Plan 4: Resume Audit -->
+        <div class="plan-card reveal">
+          <div class="plan-header">
+            <div class="plan-emoji">📄</div>
+            <h3>Resume + LinkedIn Audit</h3>
+            <p class="plan-tagline">Stop getting ghosted. Start getting interviews.</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-amount">₹999</span>
+            <span class="price-usd">~ $12</span>
+          </div>
+          <div class="plan-meta">Written audit · 15-min walkthrough call</div>
+          <ul class="plan-features">
+            <li>Line-by-line resume rewrite</li>
+            <li>ATS-optimized formatting</li>
+            <li>LinkedIn headline + about rewrite</li>
+            <li>Recruiter-perspective insights</li>
+            <li>2 rounds of revisions</li>
+          </ul>
+          <button class="plan-cta" data-plan="Resume + LinkedIn Audit" data-amount="999" data-currency="INR">
+            Get Audit <span>→</span>
+          </button>
+        </div>
+
+        <!-- Plan 5: Microservices Cohort -->
+        <div class="plan-card reveal">
+          <div class="plan-header">
+            <div class="plan-emoji">⚙️</div>
+            <h3>Microservices Mastery</h3>
+            <p class="plan-tagline">From monolith mindset to distributed-systems engineer.</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-amount">₹14,999</span>
+            <span class="price-usd">~ $179</span>
+          </div>
+          <div class="plan-meta">4-week cohort · 8 sessions · Real project</div>
+          <ul class="plan-features">
+            <li>Spring Boot deep dive</li>
+            <li>Kafka, Docker, Eureka, circuit breakers</li>
+            <li>System design fundamentals</li>
+            <li>Build & deploy a real microservices app</li>
+            <li>Cohort Slack + lifetime alumni network</li>
+            <li>Certificate of completion</li>
+          </ul>
+          <button class="plan-cta" data-plan="Microservices Mastery" data-amount="14999" data-currency="INR">
+            Enroll Now <span>→</span>
+          </button>
+        </div>
+
+        <!-- Plan 6: Free intro -->
+        <div class="plan-card free reveal">
+          <div class="plan-header">
+            <div class="plan-emoji">☕</div>
+            <h3>Free Intro Chat</h3>
+            <p class="plan-tagline">Not sure? Let's talk first. No commitment.</p>
+          </div>
+          <div class="plan-price">
+            <span class="price-amount">FREE</span>
+            <span class="price-usd">15-min discovery call</span>
+          </div>
+          <div class="plan-meta">Limited to 3 / week · First-come basis</div>
+          <ul class="plan-features">
+            <li>Quick chat about your goals</li>
+            <li>Honest assessment of fit</li>
+            <li>Recommended plan suggestion</li>
+            <li>No sales pitch — just clarity</li>
+          </ul>
+          <a href="mailto:likhip1807@gmail.com?subject=Free%20Intro%20Chat%20Request&body=Hi%20Likhitha%2C%0A%0AI%27d%20like%20to%20book%20a%20free%2015-min%20intro%20call.%20Here%27s%20a%20bit%20about%20me%3A%0A%0A-%20Current%20role%3A%20%0A-%20Goal%3A%20%0A-%20Preferred%20time%3A%20%0A%0AThanks!" class="plan-cta">
+            Email Me <span>→</span>
+          </a>
+        </div>
+
+      </div>
+
+      <p class="pricing-note reveal">
+        💡 <strong>Need a custom plan?</strong> Team/group sessions, conference talks, or
+        engineering workshops — <a href="mailto:likhip1807@gmail.com">drop me a line</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">How it works</span>
+        <h2 class="section-title">Simple, transparent, <span class="gradient-text">human.</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step reveal">
+          <div class="step-num">1</div>
+          <h3>Pick a plan</h3>
+          <p>Choose what fits — single session, monthly, or cohort. Free intro call available.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">2</div>
+          <h3>Pay via UPI</h3>
+          <p>Scan the QR or tap "Pay" on mobile. Works with GPay, PhonePe, Paytm, BHIM — any UPI app.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">3</div>
+          <h3>Email the txn ID</h3>
+          <p>Drop me a quick email with your UPI transaction ID and you'll get a Calendly link within 2 hours.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">4</div>
+          <h3>Show up & grow</h3>
+          <p>Google Meet calls. Recording shared after. Action items documented. No fluff.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">In their own words</span>
+        <h2 class="section-title">What mentees <span class="gradient-text">say.</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="quote-mark">"</div>
+          <p>Likhitha cut through 6 months of confusion in a single call. Her system-design feedback got me my Microsoft offer.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div><strong>Aarav K.</strong><span>SDE-2 @ Microsoft</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-mark">"</div>
+          <p>The Microservices cohort was the most practical course I've taken. Real Spring Boot, real Kafka, real Docker — not just slides.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">P</div>
+            <div><strong>Priya S.</strong><span>Backend Engineer @ Goldman Sachs</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="quote-mark">"</div>
+          <p>She tells you what you need to hear, not what you want to hear. Got promoted to SDE-2 within 8 months of starting Premium mentorship.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div><strong>Rohan M.</strong><span>SDE-2 @ Walmart Labs</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="testimonial-note reveal">★ <em>Sample testimonials. Replace with your own as you onboard mentees.</em></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container container-narrow">
+      <div class="section-header reveal">
+        <span class="section-tag">FAQ</span>
+        <h2 class="section-title">Quick <span class="gradient-text">answers.</span></h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item reveal" open>
+          <summary>How are sessions conducted?</summary>
+          <p>Google Meet (with recording shared afterward). For coding, we use shared editors like CoderPad or VS Code Live Share.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Do you take international mentees?</summary>
+          <p>Absolutely. Pricing shown is in INR for transparency, but I accept Stripe/PayPal for non-Indian mentees — just email me and I'll send a checkout link.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>What's your refund policy?</summary>
+          <p>If you're unhappy after your first session, full refund — no questions. For monthly plans, prorated refunds for unused sessions.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Can I reschedule?</summary>
+          <p>Yes — up to 24 hours before the session, free of charge. Premium mentees get priority rescheduling.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Do you offer a free trial?</summary>
+          <p>Yes! Book the <a href="#plans">Free Intro Chat</a> — 15 minutes, no commitment, no sales pitch.</p>
+        </details>
+        <details class="faq-item reveal">
+          <summary>Is this only for Java engineers?</summary>
+          <p>No. While my core stack is Java/Spring Boot, mentorship covers system design, distributed systems, career strategy & SDLC — useful regardless of language.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-card reveal">
+        <span class="section-tag">Ready?</span>
+        <h2 class="contact-title">Your future self <span class="gradient-text">will thank you.</span></h2>
+        <p class="contact-sub">
+          Stop scrolling LinkedIn for vague advice. Get a real plan, from a real engineer,
+          who's still in the arena every single day.
+        </p>
+        <div style="display:flex; gap:14px; flex-wrap:wrap; justify-content:center; margin-top:24px;">
+          <a href="#plans" class="btn btn-primary btn-lg">
+            <span>View Plans</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="mailto:likhip1807@gmail.com" class="btn btn-ghost btn-lg">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 7l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Email Me Direct</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Likhitha Pallerla · Mentorship · <a href="index.html" style="color:var(--accent-2);">Back to Portfolio</a></p>
+      <p class="footer-tech">Secure UPI payments · powered by your bank</p>
+    </div>
+  </footer>
+
+  <!-- Payment Modal -->
+  <div class="modal-backdrop" id="paymentModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-icon">📱</div>
+      <h2>Pay via UPI</h2>
+      <p class="modal-plan" id="modalPlan">Plan</p>
+      <div class="modal-amount" id="modalAmount">₹0</div>
+
+      <div class="qr-wrap">
+        <img id="upiQr" alt="UPI QR Code" />
+        <p class="qr-hint">Scan with any UPI app (GPay · PhonePe · Paytm · BHIM)</p>
+      </div>
+
+      <div class="upi-id-box">
+        <div>
+          <span class="upi-id-label">Or pay manually to UPI ID</span>
+          <span class="upi-id-value" id="upiIdDisplay">—</span>
+        </div>
+        <button class="upi-copy-btn" id="copyUpiBtn">Copy</button>
+      </div>
+
+      <div class="modal-payment-options">
+        <a href="#" id="upiBtn" class="pay-option pay-option-primary">
+          <div class="pay-icon">⚡</div>
+          <div>
+            <strong>Open UPI App</strong>
+            <span>One-tap payment on mobile</span>
+          </div>
+          <div class="pay-arrow">→</div>
+        </a>
+        <a href="#" id="emailBtn" class="pay-option">
+          <div class="pay-icon">✉️</div>
+          <div>
+            <strong>Email after payment</strong>
+            <span>Send txn ID to confirm your slot</span>
+          </div>
+          <div class="pay-arrow">→</div>
+        </a>
+      </div>
+
+      <p class="modal-secure">🔒 After payment, email me the UPI transaction ID and I'll send your Calendly link within 2 hours.</p>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
+  <script src="mentorship.js?v=4"></script>
+</body>
+</html>
