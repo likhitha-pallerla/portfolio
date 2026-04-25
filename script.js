@@ -61,7 +61,8 @@
   /* -------- Typed roles -------- */
   const roles = [
     'Software Engineer 2 @ Microsoft',
-    'Java Full-Stack Architect',
+    'Java Full-Stack Developer',
+    'AI Full-Stack Developer',
     'Microservices Specialist',
     'Distributed Systems Engineer',
     'Builder of Reliable Things'
